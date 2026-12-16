@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آسرة | منتجات نسائية منتقاة من شي إن</title>
+<meta name="description" content="آسرة: سيرة ذاتية إلكترونية لمتجر منتجات نسائية منتقاة من شي إن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { cairo: ['Cairo','sans-serif'] },
+  colors: { cream:'#f8f3ee', clay:'#b8876f', sand:'#b9a07d', cocoa:'#5a4636', linen:'#efe6dc' }
+}}}
+</script>
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { font-family: 'Cairo', sans-serif; background:#f8f3ee; color:#5a4636; }
+  .bar > i { display:block; height:100%; border-radius:999px; background:linear-gradient(270deg,#b8876f,#b9a07d); width:0; transition:width 1.2s ease; }
+  .tl { border-inline-start:2px solid #d9c7b4; }
+  .tl > li::before { content:""; position:absolute; inset-inline-start:-9px; top:.55rem; width:16px; height:16px; border-radius:50%; background:#f8f3ee; border:3px solid #b8876f; }
+  .field { width:100%; background:#fff; border:1px solid #e2d4c5; border-radius:.75rem; padding:.75rem 1rem; outline:none; }
+  .field:focus-visible, a:focus-visible, button:focus-visible { outline:2px solid #b8876f; outline-offset:2px; }
+  @media (prefers-reduced-motion: reduce) { html{scroll-behavior:auto} .bar > i{transition:none} }
+  @media print {
+    header, #contact form, .no-print { display:none !important; }
+    body { background:#fff; }
+    .bar > i { width: var(--w) !important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    section { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur border-b border-linen">
+  <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2 font-black text-xl text-clay">
+      <img src="logo.png" alt="شعار آسرة" class="w-9 h-9 rounded-full object-cover border border-sand/50">
+      آسرة
+    </a>
+    <nav class="flex gap-4 sm:gap-6 text-sm font-semibold overflow-x-auto whitespace-nowrap" aria-label="التنقل الرئيسي">
+      <a href="#about" class="hover:text-clay">نبذة</a>
+      <a href="#experience" class="hover:text-clay">الخبرات</a>
+      <a href="#skills" class="hover:text-clay">المهارات</a>
+      <a href="#education" class="hover:text-clay">التعليم</a>
+      <a href="#projects" class="hover:text-clay">المشاريع</a>
+      <a href="#contact" class="hover:text-clay">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- البروفايل والنبذة -->
+<section id="home" class="relative overflow-hidden">
+  <div class="absolute inset-0 -z-0">
+    <img src="banner.jpg" alt="" class="w-full h-full object-cover opacity-20" onerror="this.remove()">
+    <div class="absolute inset-0 bg-gradient-to-b from-cream/40 to-cream"></div>
+  </div>
+  <div id="about" class="relative max-w-5xl mx-auto px-4 py-14 sm:py-20 grid md:grid-cols-[auto,1fr] gap-8 items-center">
+    <div class="mx-auto">
+      <div class="w-44 h-44 sm:w-56 sm:h-56 rounded-full p-1.5 bg-gradient-to-br from-clay to-sand shadow-lg">
+        <img src="logo.png" alt="آسرة" class="w-full h-full rounded-full object-cover bg-cream">
+      </div>
+    </div>
+    <div class="text-center md:text-start">
+      <p class="text-sand font-semibold">مرحباً بكم في</p>
+      <h1 class="text-5xl sm:text-6xl font-black text-clay leading-tight">آسرة</h1>
+      <p class="text-lg sm:text-xl font-semibold mt-1">منتجات نسائية منتقاة من شي إن</p>
+      <p class="mt-4 leading-8 max-w-xl mx-auto md:mx-0">
+        أختار لكِ من شي إن قطعاً نسائية تجمع الذوق والجودة والسعر المناسب: عطور، إكسسوارات، ساعات وأناقة يومية.
+        كل منتج يمر على عيني قبل أن يصل إليكِ، لتشتري بثقة وبدون عناء البحث.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-3 justify-center md:justify-start no-print">
+        <a href="#contact" class="px-6 py-3 rounded-full bg-clay text-white font-bold shadow hover:bg-cocoa transition">تواصل معي</a>
+        <button type="button" onclick="window.print()" class="px-6 py-3 rounded-full border-2 border-clay text-clay font-bold hover:bg-clay hover:text-white transition">تحميل CV</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- شريط الأرقام -->
+<section aria-label="أرقام سريعة" class="max-w-5xl mx-auto px-4">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-px bg-linen rounded-2xl overflow-hidden border border-linen">
+    <div class="bg-white py-6 text-center"><div class="text-3xl font-black text-clay" data-count="3">0</div><div class="text-sm mt-1">سنوات خبرة</div></div>
+    <div class="bg-white py-6 text-center"><div class="text-3xl font-black text-clay" data-count="500" data-plus>0</div><div class="text-sm mt-1">منتج منتقى</div></div>
+    <div class="bg-white py-6 text-center"><div class="text-3xl font-black text-clay" data-count="200" data-plus>0</div><div class="text-sm mt-1">عميلة سعيدة</div></div>
+    <div class="bg-white py-6 text-center"><div class="text-3xl font-black text-clay" data-count="5">0</div><div class="text-sm mt-1">أقسام رئيسية</div></div>
+  </div>
+</section>
+
+<!-- الخبرات -->
+<section id="experience" class="max-w-5xl mx-auto px-4 pt-16">
+  <h2 class="text-2xl sm:text-3xl font-black text-clay mb-8">الخبرات العملية</h2>
+  <ul class="tl ps-6 space-y-8">
+    <li class="relative">
+      <span class="text-sm font-semibold text-sand">2025 – الآن</span>
+      <h3 class="text-lg font-bold">مؤسِّسة ومنسّقة المنتجات، آسرة</h3>
+      <p class="leading-7 mt-1">انتقاء منتجات شي إن النسائية، وعرضها بصور أنيقة، ومتابعة الطلبات والإجابة عن استفسارات العميلات عبر واتساب.</p>
+    </li>
+    <li class="relative">
+      <span class="text-sm font-semibold text-sand">2023 – 2025</span>
+      <h3 class="text-lg font-bold">مستشارة تسوّق شخصية، عمل حر</h3>
+      <p class="leading-7 mt-1">مساعدة الصديقات والمعارف في اختيار إطلالات وهدايا ضمن ميزانيتهن.</p>
+    </li>
+    <li class="relative">
+      <span class="text-sm font-semibold text-sand">2022 – 2023</span>
+      <h3 class="text-lg font-bold">منسّقة محتوى، تسويق بالمشاركة</h3>
+      <p class="leading-7 mt-1">نشر توصيات منتجات ومقارنات سريعة على وسائل التواصل الاجتماعي.</p>
+    </li>
+  </ul>
+  <p class="text-xs mt-6 opacity-60 no-print">هذه الخبرات نموذجية، عدّليها من وسم &lt;section id="experience"&gt; في الملف.</p>
+</section>
+
+<!-- المهارات -->
+<section id="skills" class="max-w-5xl mx-auto px-4 pt-16">
+  <h2 class="text-2xl sm:text-3xl font-black text-clay mb-8">المهارات</h2>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div class="space-y-5">
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>انتقاء المنتجات</span><span>95%</span></div><div class="bar h-2.5 rounded-full bg-linen"><i data-w="95%" style="--w:95%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>التسويق عبر السوشيال ميديا</span><span>85%</span></div><div class="bar h-2.5 rounded-full bg-linen"><i data-w="85%" style="--w:85%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>خدمة العملاء</span><span>90%</span></div><div class="bar h-2.5 rounded-full bg-linen"><i data-w="90%" style="--w:90%"></i></div></div>
+      <div><div class="flex justify-between text-sm font-semibold mb-1"><span>تصوير وتنسيق المنتجات</span><span>80%</span></div><div class="bar h-2.5 rounded-full bg-linen"><i data-w="80%" style="--w:80%"></i></div></div>
+    </div>
+    <div>
+      <h3 class="font-bold mb-3">الأدوات</h3>
+      <div class="flex flex-wrap gap-2">
+        <span class="px-4 py-1.5 rounded-full bg-white border border-linen text-sm font-semibold">شي إن SHEIN</span>
+        <span class="px-4 py-1.5 rounded-full bg-white border border-linen text-sm font-semibold">واتساب للأعمال</span>
+        <span class="px-4 py-1.5 rounded-full bg-white border border-linen text-sm font-semibold">إنستغرام</span>
+        <span class="px-4 py-1.5 rounded-full bg-white border border-linen text-sm font-semibold">تيك توك</span>
+        <span class="px-4 py-1.5 rounded-full bg-white border border-linen text-sm font-semibold">كانفا Canva</span>
+        <span class="px-4 py-1.5 rounded-full bg-white border border-linen text-sm font-semibold">إكسل Excel</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- التعليم والشهادات -->
+<section id="education" class="max-w-5xl mx-auto px-4 pt-16">
+  <h2 class="text-2xl sm:text-3xl font-black text-clay mb-8">التعليم والشهادات</h2>
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="bg-white border border-linen rounded-2xl p-5">
+      <h3 class="font-bold">المؤهل الدراسي</h3>
+      <p class="text-sm mt-1 leading-7">أضيفي هنا مؤهلك الدراسي وجهته وسنة التخرج.</p>
+    </div>
+    <div class="bg-white border border-linen rounded-2xl p-5">
+      <h3 class="font-bold">الشهادات والدورات</h3>
+      <p class="text-sm mt-1 leading-7">أضيفي هنا دورات التسويق الرقمي أو التجارة الإلكترونية التي حصلتِ عليها.</p>
+    </div>
+  </div>
+</section>
+
+<!-- المشاريع -->
+<section id="projects" class="max-w-5xl mx-auto px-4 pt-16">
+  <h2 class="text-2xl sm:text-3xl font-black text-clay mb-8">أبرز المشاريع</h2>
+  <div class="grid sm:grid-cols-3 gap-5">
+    <article class="bg-white border border-linen rounded-2xl overflow-hidden">
+      <div class="h-36 bg-linen overflow-hidden"><img src="banner.jpg" alt="" class="w-full h-full object-cover object-left" onerror="this.remove()"></div>
+      <div class="p-5"><h3 class="font-bold">ركن العطور</h3><p class="text-sm mt-2 leading-7">تشكيلة عطور منتقاة بعبوات أنيقة وروائح تناسب كل مناسبة.</p></div>
+    </article>
+    <article class="bg-white border border-linen rounded-2xl overflow-hidden">
+      <div class="h-36 bg-linen overflow-hidden"><img src="banner.jpg" alt="" class="w-full h-full object-cover object-bottom" onerror="this.remove()"></div>
+      <div class="p-5"><h3 class="font-bold">الإكسسوارات والساعات</h3><p class="text-sm mt-2 leading-7">خواتم وسلاسل وساعات بلمسة ذهبية تكمل الإطلالة.</p></div>
+    </article>
+    <article class="bg-white border border-linen rounded-2xl overflow-hidden">
+      <div class="h-36 bg-linen overflow-hidden"><img src="banner.jpg" alt="" class="w-full h-full object-cover object-right" onerror="this.remove()"></div>
+      <div class="p-5"><h3 class="font-bold">باقات الهدايا</h3><p class="text-sm mt-2 leading-7">باقات جاهزة للمناسبات تجمع العطر والإكسسوار بسعر مناسب.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="max-w-5xl mx-auto px-4 py-16">
+  <h2 class="text-2xl sm:text-3xl font-black text-clay mb-2">تواصل معي</h2>
+  <p class="mb-8">أرسلي رسالتك وتصلني مباشرة على واتساب: <bdi dir="ltr" class="font-bold">0118616195</bdi></p>
+  <form id="msgForm" class="bg-white border border-linen rounded-2xl p-5 sm:p-8 grid gap-4 max-w-xl">
+    <label class="grid gap-1 text-sm font-semibold">الاسم<input class="field" id="fName" required autocomplete="name"></label>
+    <label class="grid gap-1 text-sm font-semibold">رسالتك<textarea class="field" id="fMsg" rows="4" required></textarea></label>
+    <button type="submit" class="px-6 py-3 rounded-full bg-clay text-white font-bold hover:bg-cocoa transition justify-self-start">إرسال عبر واتساب</button>
+  </form>
+</section>
+</main>
+
+<footer class="bg-cocoa text-cream/90 text-center py-8 text-sm">
+  <img src="logo.png" alt="" class="w-12 h-12 rounded-full mx-auto mb-3 object-cover">
+  <p class="font-bold">آسرة · منتجات شي إن المنتقاة</p>
+  <p class="mt-1 opacity-70">© <span id="yr"></span> جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+  // ضعي رقمك بصيغة دولية بدون صفر أو + ليعمل واتساب، مثال: 9665xxxxxxxx
+  const WA_NUMBER = '0118616195';
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  document.getElementById('msgForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const t = `مرحباً آسرة، أنا ${fName.value}\n${fMsg.value}`;
+    window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
+  });
+
+  // أشرطة التقدم والعدّادات عند الظهور
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    const el = en.target; io.unobserve(el);
+    if (el.dataset.w) el.style.width = el.dataset.w;
+    if (el.dataset.count) {
+      const end = +el.dataset.count, plus = 'plus' in el.dataset; let n = 0;
+      const step = Math.max(1, Math.ceil(end / 40));
+      const id = setInterval(() => { n = Math.min(end, n + step); el.textContent = n + (n === end && plus ? '+' : ''); if (n === end) clearInterval(id); }, 30);
+    }
+  }), { threshold: .4 });
+  document.querySelectorAll('[data-w],[data-count]').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
